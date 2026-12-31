@@ -185,9 +185,9 @@ dependencies = [
 
 [[package]]
 name = "placement-machines"
-version = "0.5.1"
+version = "0.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2256f7a77b7b977d631558fb5fbc6f1129a3adb916a04f683f62c00072ee9382"
+checksum = "9ae74226d85bc8d6bdae4e67a3507fd62a919efd5cbbd2ddbb9fb3220bdc6d75"
 
 [[package]]
 name = "proc-macro2"
