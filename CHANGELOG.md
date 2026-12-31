@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.2](https://github.com/seuros/gossip_machines/compare/gossip_machines/v0.5.1...gossip_machines/v0.5.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** raise the placement-machines floor to 0.5.2 ([505978e](https://github.com/seuros/gossip_machines/commit/505978eb7c31f4b2e100710a700794ed636b82d4))
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a2ad007](https://github.com/seuros/gossip_machines/commit/a2ad00728388550e436a0953a7b09dab86c0ce4f))
+
 ## [0.5.1](https://github.com/seuros/gossip_machines/compare/gossip_machines/v0.5.0...gossip_machines/v0.5.1) (2026-11-16)
 
 
