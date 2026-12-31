@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.1](https://github.com/seuros/gossip_machines/compare/gossip-machines-v0.6.0...gossip-machines-v0.6.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([a2ad007](https://github.com/seuros/gossip_machines/commit/a2ad00728388550e436a0953a7b09dab86c0ce4f))
+
 ## [0.6.0](https://github.com/seuros/gossip_machines/compare/gossip-machines-v0.5.0...gossip-machines-v0.6.0) (2026-11-16)
 
 
